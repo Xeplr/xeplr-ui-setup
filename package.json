@@ -1,6 +1,6 @@
 {
   "name": "@xeplr/ui-setup",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The App settings page for @xeplr/setup — a running app's env file seen and changed by its Super Admin, then the app restarts into it. Model, controller, a default design and the blocking design check.",
   "type": "module",
   "main": "src/index.js",
