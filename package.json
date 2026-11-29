@@ -1,0 +1,52 @@
+{
+  "name": "@xeplr/ui-setup",
+  "version": "0.1.0",
+  "description": "The App settings page for @xeplr/setup — a running app's env file seen and changed by its Super Admin, then the app restarts into it. Model, controller, a default design and the blocking design check.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./model": "./src/settingsModel.js",
+    "./api": "./src/settingsApi.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "xeplr",
+    "setup",
+    "settings",
+    "env",
+    "react"
+  ],
+  "author": "xeplr",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xeplr/xeplr-ui-setup.git"
+  },
+  "homepage": "https://github.com/Xeplr/xeplr-ui-setup#readme",
+  "bugs": {
+    "url": "https://github.com/Xeplr/xeplr-ui-setup/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@xeplr/ui-utils": "^1.1.14",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-router-dom": "^6.0.0 || ^7.0.0"
+  },
+  "devDependencies": {
+    "@xeplr/setup": "^0.2.0",
+    "@xeplr/ui-utils": "^1.1.14",
+    "esbuild": "^0.25.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.2"
+  }
+}

@@ -1,0 +1,73 @@
+/* The App settings page's default design. Colours come from @xeplr/ui-account's
+   theme tokens (--xeplr-*, dark by default) with dark fallbacks, so the page
+   also stands alone. Every class is namespaced xeplr-settings-*. */
+.xeplr-settings {
+  --xs-ink: var(--xeplr-text-primary, #e6e8ee);
+  --xs-muted: var(--xeplr-text-muted, #9aa3b2);
+  --xs-surface: var(--xeplr-bg-secondary, #171a21);
+  --xs-hair: var(--xeplr-border-primary, #2a2f3a);
+  --xs-accent: var(--xeplr-accent, #6d8cff);
+  --xs-accent-text: var(--xeplr-accent-text, #ffffff);
+  --xs-good: var(--xeplr-success, #3fb950);
+  --xs-warn: var(--xeplr-warning, #d29922);
+  --xs-bad: var(--xeplr-danger, #f85149);
+  color: var(--xs-ink); padding: 20px 16px; box-sizing: border-box; width: 100%;
+}
+.xeplr-settings * { box-sizing: border-box; }
+.xeplr-settings-head { margin-bottom: 18px; }
+.xeplr-settings-title { margin: 0; font-size: 22px; font-weight: 650; }
+.xeplr-settings-card-title { margin: 0; font-size: 17px; font-weight: 650; }
+.xeplr-settings-sub { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--xs-muted); }
+.xeplr-settings-alert { margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--xs-bad); color: var(--xs-bad); font-size: 13.5px; }
+.xeplr-settings-body { display: grid; grid-template-columns: minmax(200px, 240px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.xeplr-settings-nav { display: flex; flex-direction: column; gap: 6px; }
+.xeplr-settings-tab {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--xs-hair); background: var(--xs-surface);
+  color: var(--xs-ink); font: inherit; font-size: 14px; text-align: left; cursor: pointer;
+}
+.xeplr-settings-tab:hover { border-color: var(--xs-accent); }
+.xeplr-settings-tab.is-open { border-color: var(--xs-accent); box-shadow: inset 3px 0 0 var(--xs-accent); font-weight: 600; }
+.xeplr-settings-tab-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.xeplr-settings-pill { flex: 0 0 auto; display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--xs-hair); white-space: nowrap; }
+.xeplr-settings-pill.is-good { color: var(--xs-good); border-color: var(--xs-good); }
+.xeplr-settings-pill.is-warn { color: var(--xs-warn); border-color: var(--xs-warn); }
+.xeplr-settings-pill.is-bad { color: var(--xs-bad); border-color: var(--xs-bad); }
+.xeplr-settings-pill.is-neutral { color: var(--xs-muted); }
+.xeplr-settings-card { padding: 18px; border-radius: 12px; border: 1px solid var(--xs-hair); background: var(--xs-surface); min-width: 0; }
+.xeplr-settings-section-head { margin-bottom: 14px; }
+.xeplr-settings-status { margin: 8px 0 0; font-size: 13.5px; }
+.xeplr-settings-status.is-good { color: var(--xs-good); }
+.xeplr-settings-status.is-warn { color: var(--xs-warn); }
+.xeplr-settings-status.is-bad { color: var(--xs-bad); }
+.xeplr-settings-list { list-style: none; margin: 0; padding: 0; }
+.xeplr-settings-row { display: grid; grid-template-columns: minmax(180px, 2fr) minmax(0, 3fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--xs-hair); }
+.xeplr-settings-label label { font-weight: 600; font-size: 14px; }
+.xeplr-settings-name { display: block; margin-top: 2px; font-size: 12px; color: var(--xs-muted); word-break: break-all; }
+.xeplr-settings-help, .xeplr-settings-why { margin: 4px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--xs-muted); }
+.xeplr-settings-value { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; min-width: 0; }
+.xeplr-settings-input {
+  width: 100%; height: 36px; padding: 0 10px; border-radius: 8px; font: inherit; font-size: 14px;
+  border: 1px solid var(--xeplr-input-border, var(--xs-hair)); background: var(--xeplr-input-bg, transparent); color: var(--xeplr-input-text, var(--xs-ink));
+}
+.xeplr-settings-input:focus { outline: none; border-color: var(--xs-accent); }
+.xeplr-settings-fixed { font-size: 14px; word-break: break-all; }
+.xeplr-settings-problem { margin: 0; font-size: 12.5px; color: var(--xs-bad); }
+.xeplr-settings-problems { padding-left: 28px; }
+.xeplr-settings-checks { margin: 12px 0 0; padding-left: 18px; font-size: 13.5px; }
+.xeplr-settings-checks .is-good { color: var(--xs-good); }
+.xeplr-settings-checks .is-bad { color: var(--xs-bad); }
+.xeplr-settings-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
+.xeplr-settings-primary, .xeplr-settings-button {
+  height: 34px; padding: 0 14px; border-radius: 8px; font: inherit; font-size: 13.5px; cursor: pointer; white-space: nowrap;
+  border: 1px solid var(--xs-hair); background: transparent; color: var(--xs-ink);
+}
+.xeplr-settings-primary { background: var(--xs-accent); border-color: var(--xs-accent); color: var(--xs-accent-text); font-weight: 600; }
+.xeplr-settings-primary:disabled, .xeplr-settings-button:disabled { opacity: .5; cursor: default; }
+.xeplr-settings-count { font-size: 13px; color: var(--xs-muted); }
+.xeplr-settings-broken { padding: 16px; border: 1px solid var(--xs-bad); border-radius: 10px; color: var(--xs-bad); }
+@media (max-width: 760px) {
+  .xeplr-settings-body, .xeplr-settings-row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .xeplr-settings-nav { flex-direction: row; overflow-x: auto; }
+  .xeplr-settings-tab { flex: 0 0 auto; }
+}
